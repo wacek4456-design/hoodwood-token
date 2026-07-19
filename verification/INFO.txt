@@ -1,0 +1,14 @@
+HOODWOOD ($HWD) — Blockscout verification inputs
+
+Explorer page: https://robinhoodchain.blockscout.com/address/0x175acC573dDd8DdE6f4B46B3B3cA1a14b40410a8?tab=contract
+
+Verification method : Solidity (Standard JSON Input)
+Upload file         : verification/standard-input.json
+Contract address    : 0x175acC573dDd8DdE6f4B46B3B3cA1a14b40410a8
+Contract name       : HoodwoodToken
+Compiler version    : v0.8.26+commit.8a97fa7a
+EVM version         : paris  (already inside the JSON)
+Optimization        : enabled, 200 runs (already inside the JSON)
+License             : MIT
+Constructor args    : 0x00000000000000000000000089e5db8b5aa49aa85ac63f691524311aeb649eba
+  (ABI-encoded single address = the Uniswap V2 Router)
